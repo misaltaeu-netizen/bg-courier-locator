@@ -9,9 +9,9 @@
 
 Готовите файлове за чекаута се сервират от jsDelivr, закачени за конкретен commit (стабилен кеш):
 
-- `https://cdn.jsdelivr.net/gh/misaltaeu-netizen/bg-courier-locator@PIN/locator.js`
-- `https://cdn.jsdelivr.net/gh/misaltaeu-netizen/bg-courier-locator@PIN/locator.css`
-- `https://cdn.jsdelivr.net/gh/misaltaeu-netizen/bg-courier-locator@PIN/data/offices.json`
+- `https://cdn.jsdelivr.net/gh/misaltaeu-netizen/bg-courier-locator@0f05c7dcda5ce88514f478366f2d9f2c201ee0fb/locator.js`
+- `https://cdn.jsdelivr.net/gh/misaltaeu-netizen/bg-courier-locator@0f05c7dcda5ce88514f478366f2d9f2c201ee0fb/locator.css`
+- `https://cdn.jsdelivr.net/gh/misaltaeu-netizen/bg-courier-locator@0f05c7dcda5ce88514f478366f2d9f2c201ee0fb/data/offices.json`
 
 Точният PIN (SHA на commit) е в `snippet.html` и `PASTE.md`. Не ползвай `@main`: jsDelivr го кешира дълго и може да сервира стар файл.
 
@@ -21,6 +21,6 @@
 2. Копирай новия commit SHA.
 3. Смени PIN в `snippet.html` и `PASTE.md` и качи и тях.
 4. В ConvertBuilder CODE PRO смени същия PIN в трите адреса.
-5. По желание изчисти кеша: `https://purge.jsdelivr.net/gh/misaltaeu-netizen/bg-courier-locator@PIN/locator.js` (и същото за css и json).
+5. По желание изчисти кеша: `https://purge.jsdelivr.net/gh/misaltaeu-netizen/bg-courier-locator@0f05c7dcda5ce88514f478366f2d9f2c201ee0fb/locator.js` (и същото за css и json).
 
 Инструкции за залепване: `PASTE.md`. Обновяване на данните: `python3 refresh.py`.

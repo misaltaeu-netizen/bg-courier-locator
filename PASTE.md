@@ -6,7 +6,7 @@
 
 База:
 
-`https://cdn.jsdelivr.net/gh/misaltaeu-netizen/bg-courier-locator@PIN/`
+`https://cdn.jsdelivr.net/gh/misaltaeu-netizen/bg-courier-locator@0f05c7dcda5ce88514f478366f2d9f2c201ee0fb/`
 
 Файлове:
 
@@ -14,16 +14,16 @@
 - `locator.css`
 - `data/offices.json`
 
-PIN е пълният SHA на commit, не `@main`. Так jsDelivr не сервира стар кеш. При обновяване: качи новите файлове, вземи новия SHA, смени PIN тук и в CODE PRO. По желание изчисти кеша с `https://purge.jsdelivr.net/gh/misaltaeu-netizen/bg-courier-locator@PIN/locator.js` (и същото за css и json).
+PIN е пълният SHA на commit, не `@main`. Така jsDelivr не сервира стар кеш. При обновяване: качи новите файлове, вземи новия SHA, смени PIN тук и в CODE PRO. По желание изчисти кеша с `https://purge.jsdelivr.net/gh/misaltaeu-netizen/bg-courier-locator@0f05c7dcda5ce88514f478366f2d9f2c201ee0fb/locator.js` (и същото за css и json).
 
 ## Залепи това в CODE PRO на чекаута, над формата
 
 Цените са за Коледна кутия. За следваща фуния смени само `data-price-*`. Не пипай пиксела.
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/misaltaeu-netizen/bg-courier-locator@PIN/locator.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/misaltaeu-netizen/bg-courier-locator@0f05c7dcda5ce88514f478366f2d9f2c201ee0fb/locator.css">
 <div id="bg-courier-locator"
-  data-offices-url="https://cdn.jsdelivr.net/gh/misaltaeu-netizen/bg-courier-locator@PIN/data/offices.json"
+  data-offices-url="https://cdn.jsdelivr.net/gh/misaltaeu-netizen/bg-courier-locator@0f05c7dcda5ce88514f478366f2d9f2c201ee0fb/data/offices.json"
   data-price-econt-office="3.50"
   data-price-econt-box="3.50"
   data-price-econt-address="4.50"
@@ -32,7 +32,7 @@ PIN е пълният SHA на commit, не `@main`. Так jsDelivr не сер
   data-price-speedy-address="4.00"
   data-days="1-3 работни дни"
   data-currency="€"></div>
-<script src="https://cdn.jsdelivr.net/gh/misaltaeu-netizen/bg-courier-locator@PIN/locator.js" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/misaltaeu-netizen/bg-courier-locator@0f05c7dcda5ce88514f478366f2d9f2c201ee0fb/locator.js" defer></script>
 ```
 
 ## Какво прави скриптът
